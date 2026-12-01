@@ -13,7 +13,7 @@ import { authors } from "@/lib/data/authors";
 // stamping every deploy with the build time made every page look like it had
 // fresh content on every push, which an SEO audit flagged as misleading to
 // crawlers. Blog posts and authors already carry their own real dates below.
-const CONTENT_LAST_UPDATED = new Date("2026-10-26");
+const CONTENT_LAST_UPDATED = new Date("2026-12-01");
 
 // Pages whose content changes every time a post is published (the homepage
 // shows the latest posts, the blog index lists them) use the newest post date.

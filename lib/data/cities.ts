@@ -56,6 +56,11 @@ export const cities: CityEntry[] = [
   // not already have a page.
   { slug: "tampa", name: "Tampa", stateSlug: "florida" },
   { slug: "orlando", name: "Orlando", stateSlug: "florida", variantSalt: "orlando-b" },
+  // Florida city batch 2 (4 cities, approved 2026-12-01).
+  { slug: "st-petersburg", name: "St. Petersburg", stateSlug: "florida" },
+  { slug: "fort-lauderdale", name: "Fort Lauderdale", stateSlug: "florida" },
+  { slug: "hialeah", name: "Hialeah", stateSlug: "florida" },
+  { slug: "tallahassee", name: "Tallahassee", stateSlug: "florida" },
 ];
 
 export function getCity(slug: string): CityEntry | undefined {

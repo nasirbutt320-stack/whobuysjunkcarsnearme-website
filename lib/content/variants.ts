@@ -352,6 +352,10 @@ export const cityFact: Record<string, string> = {
   miami: "Miami's humidity and salt air can be hard on a vehicle's undercarriage, something we account for rather than penalize you for.",
   tampa: "Tampa is the seat of Hillsborough County and home to Port Tampa Bay, the largest port in Florida by tonnage, so trucks and work vehicles are a regular part of the local mix, and we buy those too.",
   orlando: "Orlando is the seat of Orange County and home to Orlando International Airport, the busiest airport in Florida, and our pickups cover the whole metro area, not just the city limits.",
+  "st-petersburg": "St. Petersburg sits on a peninsula between Tampa Bay and the Gulf of Mexico, and salt air along the waterfront is hard on car bodies, which we factor into an offer rather than use as a reason to lowball. It is the largest city in Pinellas County and is known for its downtown waterfront and the Dali Museum.",
+  "fort-lauderdale": "Fort Lauderdale is the seat of Broward County, with canals running through many of its neighborhoods and the Atlantic just to the east, so we pick up from tight driveways and waterside streets as well as open lots. Port Everglades and Fort Lauderdale-Hollywood International Airport are both in the area.",
+  hialeah: "Hialeah is one of the largest cities in Florida, in Miami-Dade County just northwest of downtown Miami, and our pickups cover the surrounding area as well as the city itself. Hialeah Park Racing & Casino, a historic racetrack, is in the city.",
+  tallahassee: "Tallahassee is Florida's state capital and home to Florida State University and Florida A&M University, and our pickups reach beyond the city into the surrounding Panhandle area. The city sits in Leon County, with the Florida State Capitol downtown and the Apalachicola National Forest to the southwest.",
 };
 
 // ---------------------------------------------------------------------------
