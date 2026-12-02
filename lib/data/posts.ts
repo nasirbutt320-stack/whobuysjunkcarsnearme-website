@@ -511,6 +511,47 @@ export const posts: PostEntry[] = [
       "A car that doesn't run isn't a project you're obligated to finish before you can sell it for cash. Describing it honestly, lining up your paperwork, and comparing a couple of offers is really the whole process. If you're ready to see what yours is worth, getting a quote takes a few minutes and doesn't require the engine to turn over even once.",
     ],
   },
+  {
+    slug: "junk-car-buyer-scams-to-watch-out-for",
+    title: "5 Junk Car Buyer Scams to Watch Out For",
+    excerpt:
+      "The warning signs of bait-and-switch quotes, fake towing fees, and other tactics some junk car buyers use, so you don't get shorted on the sale.",
+    date: "2026-12-02",
+    category: "blog",
+    author: "cashforcar39gmail-com",
+    content: [
+      "Selling a junk car is usually a quick, straightforward transaction, but like any business that involves cash changing hands at your doorstep, it attracts a few bad actors alongside the legitimate buyers. None of the tactics below are universal, most people who buy junk cars do exactly what they say they will, but knowing the warning signs ahead of time means you won't be caught off guard if you run into one.",
+      "The most common one is the bait-and-switch quote. You describe your car over the phone or online, get a number that sounds fair, and schedule a pickup. Then the driver shows up, walks around the car for a minute, and suddenly the number is lower, sometimes a lot lower, citing damage or issues you already disclosed. A legitimate buyer prices based on what you described and honors that number at pickup as long as the car matches your description. If the price moves without a real reason, like a part you forgot to mention or damage you genuinely didn't know about, that's a sign the first number was never real to begin with.",
+      "Another red flag is a tow truck that shows up unmarked, with a driver who can't clearly say who they're picking up the car for. Legitimate junk car buyers work with tow operators who can confirm the company name, the offer you were given, and the pickup details without hesitation. If a truck arrives and the driver seems to be improvising, or asks you to sign something before telling you what it says, slow down and ask questions before handing over your keys or your title.",
+      "Some buyers try to flip the payment order: they ask you to sign the title over and let them tow the car away first, promising to mail a check or send payment afterward. Once the car and the title are both gone, you have very little leverage to make that happen, and chasing down a payment after the fact is far harder than confirming it before the car leaves your driveway. With a legitimate sale, payment happens at pickup, on the spot, before the car is loaded and driven away, not as a promise for later.",
+      "Lowballing after arrival is a close cousin of the bait-and-switch, but it shows up as invented problems rather than a vague \"it's worth less now.\" A driver might claim to find rust, a cracked frame, or missing parts that weren't there, or weren't mentioned as a factor, when you described the car. If you're confident in what you disclosed, it's fair to ask the driver to point out specifically what changed the number, and to push back if the explanation doesn't match what you can see on your own car.",
+      "Watch out too for \"free towing\" that isn't actually free. Some buyers advertise no-cost towing and then quietly build a towing charge into a lower final offer, or add a separate fee once the driver is already there with your car on the hook. A straightforward offer already accounts for the cost of pickup; you shouldn't see towing show up as a surprise deduction or a line-item fee after the fact.",
+      "Most of these scams share the same weak point: they rely on you not having anything in writing and not knowing what to expect going in. Getting a quote that covers your car's year, make, model, and condition, confirming that towing is included rather than added later, and knowing that payment happens at pickup rather than afterward covers most of what can go wrong. It's also worth comparing more than one offer, even if you're fairly confident in the first one, since a second quote gives you something to measure it against if anything feels off on pickup day. If you're dealing with a car that doesn't run, [the process still works the same way](/how-to-sell-a-car-that-doesnt-run-step-by-step/), you just want the same assurances before the tow truck is on its way.",
+      "None of this should make selling a junk car feel riskier than it actually is for most people. The majority of pickups go exactly as described: a quote based on honest details, a scheduled pickup, and payment on the spot. Knowing what the warning signs look like just means you're prepared rather than caught off guard. If you want to see what your car is worth, [getting a free quote](/get-quote/) takes a few minutes, and you can ask upfront about towing and payment so there are no surprises on pickup day.",
+    ],
+    faqs: [
+      {
+        question: "Is it normal for a junk car quote to change once the tow truck arrives?",
+        answer:
+          "Not unless the car genuinely doesn't match what you described, like a part you forgot to mention. A legitimate buyer honors the number you were quoted as long as the car matches your description.",
+      },
+      {
+        question: "Should I let a buyer tow my car before I'm paid?",
+        answer:
+          "No. Payment should happen at pickup, before the car is loaded and driven away, not as a promise to pay you afterward.",
+      },
+      {
+        question: "Is free towing ever a hidden fee?",
+        answer:
+          "It can be with some buyers, who build a towing cost into a lower offer or add it as a surprise charge on pickup day. Confirm towing is included in the number you're quoted, not added later.",
+      },
+      {
+        question: "How can I tell if a junk car buyer is legitimate?",
+        answer:
+          "A legitimate buyer gives you a real number based on your car's details, can confirm the pickup details through their driver, includes towing in the offer, and pays you on the spot rather than after the fact.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): PostEntry | undefined {
