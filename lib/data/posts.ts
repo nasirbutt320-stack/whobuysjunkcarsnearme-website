@@ -552,6 +552,58 @@ export const posts: PostEntry[] = [
       },
     ],
   },
+  {
+    slug: "hail-damaged-car-sell-for-cash",
+    title: "Hail-Damaged Car? What It's Worth and How to Sell It for Cash",
+    excerpt:
+      "Hail dents look purely cosmetic, but they still scare off private buyers and can push an insurer toward a total loss. Here's what actually determines your car's value and how to sell it without fixing a single dent.",
+    date: "2026-12-03",
+    category: "blog",
+    author: "cashforcar39gmail-com",
+    content: [
+      "A bad hailstorm can leave a car looking like it lost a fight, dozens of small dents across the hood, roof, and trunk, sometimes a cracked windshield or back glass on top of it. The strange part is that none of that usually touches how the car actually drives. The engine still runs the same, the transmission doesn't know the difference, and the dents themselves are almost always cosmetic. That disconnect, between how bad it looks and how little actually changed mechanically, is exactly what makes hail-damaged cars confusing to sell. It's a familiar problem in parts of the country that see hail regularly, including states like [Texas](/texas/) and [Oklahoma](/oklahoma/), where a single spring storm can leave a whole block of cars looking the same way.",
+      "## What Hail Damage Actually Does to a Car",
+      "Hail dents are body damage, not structural or mechanical damage. A storm severe enough to leave marks can dent sheet metal across the hood, roof, trunk lid, and sometimes the fenders and doors, and it can crack or shatter glass if the stones were large enough. What it generally doesn't touch is anything underneath the body: the engine, transmission, suspension, and electrical systems are usually unaffected unless the storm also caused separate problems, like water getting in through a cracked windshield. The number of dents and how deep they are is what drives the cosmetic cost, not anything about whether the car still runs.",
+      "## How Insurance Usually Handles a Hail Claim",
+      "If you carry comprehensive coverage, hail is one of the more straightforward things an insurer deals with, since the damage is visible and easy to document. An adjuster typically counts and measures the dents, estimates what repair would cost, usually through paintless dent repair for smaller dings or traditional bodywork for anything deeper, and decides whether to pay for that repair or declare the car a total loss. A total loss happens when the repair estimate comes close to or exceeds what the car is worth, which is more common on an older vehicle with lower value than on a newer one. If your car gets totaled for hail damage, it typically ends up with a branded title similar to [other total-loss vehicles](/salvage-title-vs-junk-title-whats-the-difference/), and your state's DMV is the right place to confirm exactly what that means for your paperwork going forward. If you don't carry comprehensive coverage, hail damage isn't something your policy covers at all, and repairing or selling the car as-is is entirely up to you.",
+      "## Why Private Buyers Are Harder to Convince Than the Damage Warrants",
+      "This is where hail-damaged cars get an unfair reputation. A private buyer looking at a car covered in dents tends to assume the worst, that if the body took this much damage, something else must be wrong too, even when that's not actually true. Listings with visible hail damage often sit longer and draw lower offers than the mechanical condition would justify, simply because buyers are pricing in uncertainty rather than reality. On top of that, if your car does carry a branded title from an insurance total loss, that shows up on a vehicle history report and makes some buyers walk away before they've even asked about the dents themselves.",
+      "## What a Cash Buyer Looks at Instead",
+      "A buyer who deals in damaged and non-running vehicles isn't pricing the car the way a private buyer would. The offer comes from the car's actual mechanical condition, what parts are still usable, and its weight in scrap metal if it isn't going back on the road, not from how many dents are visible from across the driveway. That means you don't need to get the dents pulled, the glass replaced, or anything cosmetic addressed before selling. Describe the car honestly, including the hail damage and whether anything else happened as a result (a cracked windshield that let water in, for example), and a buyer who specializes in this kind of vehicle can give you an accurate number based on what's really going on with it.",
+      "## Repair It, Sell It As-Is, or Junk It?",
+      "If the car is otherwise in good shape and you plan to keep driving it, getting a repair estimate from a local body shop is worth doing, especially for paintless dent repair, which is often cheaper than traditional bodywork since it doesn't involve repainting. Whether that repair makes financial sense depends on your car's overall value and how long you plan to keep it, which is a calculation only you can really make with a real estimate in hand. If you're not planning to keep the car, or the dents are just one more reason on a pile of reasons you're ready to be done with it, selling it as-is to a cash buyer skips the repair question entirely. You're not fixing anything to make the sale happen; you're just getting paid for the car as it actually sits.",
+      "## Getting a Quote and What Happens at Pickup",
+      "Getting an offer works the same way it does for any other damaged vehicle: describe the year, make, and model, whether it still runs, the extent of the hail damage, and anything else going on with it, title status included. A buyer can usually give you a number without needing to see the car in person first, and if you accept, pickup is scheduled around your schedule rather than theirs. Many areas offer free towing and same-day pickup, so a car sitting under a tarp because you haven't gotten around to the dents doesn't need to sit there much longer. Have your title and a photo ID ready, and if the car was declared a total loss and carries a branded title, mention that upfront so the buyer knows what paperwork to expect.",
+      "Dents from a hailstorm don't have to turn into a drawn-out decision about body shops and repair estimates if you'd rather just move on from the car. If you want to know what yours is actually worth, [getting a free quote](/get-quote/) takes a few minutes and doesn't require a single dent to be fixed first.",
+    ],
+    faqs: [
+      {
+        question: "Does hail damage mean something is mechanically wrong with the car?",
+        answer:
+          "Not usually. Hail dents are body damage from the outside in, and they typically don't affect the engine, transmission, or other mechanical systems unless a separate issue, like a cracked windshield letting in water, caused additional damage.",
+      },
+      {
+        question: "Will my insurance cover hail damage?",
+        answer:
+          "Only if you carry comprehensive coverage. If you have it, your insurer typically assesses the dents and either pays for repair or declares a total loss if the repair cost is close to or more than the car's value. Without comprehensive coverage, hail damage isn't covered.",
+      },
+      {
+        question: "Do I need to repair the dents before selling my car?",
+        answer:
+          "No. A cash buyer who deals with damaged vehicles prices the car based on its real mechanical condition and value, not cosmetic dents, so you can sell it as-is without any bodywork.",
+      },
+      {
+        question: "Is paintless dent repair worth doing before I sell?",
+        answer:
+          "It depends on your car's overall value and whether you plan to keep driving it. Get a repair estimate and compare it to what a cash offer would get you as-is before deciding either way.",
+      },
+      {
+        question: "What if my car already has a branded title from a hail total loss?",
+        answer:
+          "It still has value to a cash buyer. Mention the branded title upfront, and your state's DMV can confirm exactly what that designation means for your specific paperwork.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): PostEntry | undefined {

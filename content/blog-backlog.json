@@ -64,6 +64,49 @@
       "angle": "Genuinely useful consumer-protection content: bait-and-switch quotes, unlicensed tow operators, unpaid-until-pickup schemes, lowballing after arrival, and fake 'free towing' fees. Helps trust/E-E-A-T even though it doesn't directly sell.",
       "status": "published",
       "publishedSlug": "junk-car-buyer-scams-to-watch-out-for"
+    },
+    {
+      "id": "hail-damaged-car",
+      "title": "Hail-Damaged Car? What It's Worth and How to Sell It for Cash",
+      "targetKeyword": "hail damaged car sell for cash",
+      "angle": "Explain that hail dents are cosmetic/body damage, not mechanical, how insurance comprehensive coverage and total-loss decisions work for hail claims in general terms, why private buyers undervalue these cars anyway, and why a cash buyer prices on real condition instead of dents.",
+      "status": "published",
+      "publishedSlug": "hail-damaged-car-sell-for-cash"
+    },
+    {
+      "id": "junk-car-with-lien-or-loan",
+      "title": "Can You Sell a Junk Car That Still Has a Loan or Lien on It?",
+      "targetKeyword": "sell car with lien on it",
+      "angle": "Explain what a lien means in general terms, how a payoff amount factors into any sale, how lienholders are typically involved in a title transfer, and why having an outstanding loan doesn't block a junk car sale, it just adds a coordination step. Avoid stating specific state lien-release procedures as fact.",
+      "status": "pending"
+    },
+    {
+      "id": "junk-car-missing-parts",
+      "title": "Can You Sell a Junk Car With a Missing Engine or Missing Parts?",
+      "targetKeyword": "sell junk car missing parts",
+      "angle": "Cover how missing major components (engine, transmission, catalytic converter, wheels) affect a cash offer versus how much people assume it does, why disclosing missing parts upfront matters, and that a car doesn't need to be complete to have value.",
+      "status": "pending"
+    },
+    {
+      "id": "donate-vs-sell-vs-junk-old-car",
+      "title": "Donate, Sell Private Party, or Junk Your Old Car: How to Decide",
+      "targetKeyword": "donate or sell old car",
+      "angle": "Three-way comparison distinct from the existing trade-in-vs-junk post: tax-deduction donation route, private-party sale effort/risk, and a direct cash sale, weighing speed, hassle, and condition requirements for each without inventing numbers or deduction amounts.",
+      "status": "pending"
+    },
+    {
+      "id": "prepare-car-before-tow-pickup",
+      "title": "What to Do Before the Tow Truck Arrives: Preparing Your Junk Car for Pickup",
+      "targetKeyword": "prepare car for junk pickup",
+      "angle": "Practical checklist distinct from the existing non-running-car step-by-step post: removing personal belongings and license plates, locating the title and keys, clearing access to the car, and what to expect the driver to check on arrival.",
+      "status": "pending"
+    },
+    {
+      "id": "old-car-failed-inspection",
+      "title": "My Car Failed Inspection or Emissions. What Are My Options?",
+      "targetKeyword": "car failed inspection what to do",
+      "angle": "General overview of why a car might fail inspection or emissions, the repair-vs-not-worth-it decision for an older vehicle, and selling it as-is to a cash buyer instead of paying for repairs just to keep it road-legal. Keep inspection/emissions rules general since they vary by state.",
+      "status": "pending"
     }
   ]
 }
