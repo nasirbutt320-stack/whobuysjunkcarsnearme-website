@@ -604,6 +604,53 @@ export const posts: PostEntry[] = [
       },
     ],
   },
+  {
+    slug: "sell-junk-car-with-a-loan-or-lien",
+    title: "Can You Sell a Junk Car That Still Has a Loan or Lien on It?",
+    excerpt:
+      "An outstanding loan on a car you want to junk sounds like a dead end, but in most cases it's just one extra coordination step, not a reason the sale falls through.",
+    date: "2026-12-16",
+    category: "blog",
+    author: "cashforcar39gmail-com",
+    content: [
+      "Finding out your old car still has a loan attached to it, or realizing you're not totally sure whether it does, can make junking it feel more complicated than it actually is. The instinct is to assume a lien means the car isn't really yours to sell yet, so the whole thing stalls before it starts. In practice, a lien changes who else needs to be involved in the sale, not whether the sale can happen.",
+      "## What a Lien Actually Is",
+      "A lien is a lender's legal claim on a vehicle, put there because the car was used as collateral for a loan. It's the lender's way of making sure that if the loan never gets repaid, they have a right to the vehicle itself. The lien is recorded against the title, and depending on your state, the lender may hold on to the title while the loan is active. None of that makes the car not yours, you're still the registered owner and the one who decides whether to sell it, but it does mean someone else has a financial stake in it until the loan is settled.",
+      "## Does Owing Money on the Car Stop You From Selling It?",
+      "No, and this is the part that surprises people the most. A car with an open loan isn't locked in place until the last payment clears. What changes is how the sale gets wrapped up: the payoff has to be handled as part of the transaction instead of afterward. Dealerships and private-party sales deal with this constantly when someone trades in or sells a financed car, and a junk car sale works on the same underlying logic, just with fewer moving parts since you're not negotiating a trade-in value against a new purchase.",
+      "## How the Payoff Figures Into the Sale",
+      "Before a lien can be cleared, the lender needs to be paid whatever is still owed on the loan. In a typical sale, that happens one of two ways: either you settle the remaining balance yourself before or at the time of sale, or the amount gets handled directly out of the proceeds so the lender is paid and the lien is released as part of closing out the deal. Which approach makes sense depends on how much is left on the loan relative to what the car is worth as a junk or damaged vehicle, something only you and your lender can really work out together. A legitimate buyer isn't going to pretend the loan doesn't exist, and you shouldn't either, bringing it up early is what keeps the process moving instead of stalling it.",
+      "## Getting the Lienholder Out of the Picture",
+      "Once the payoff is handled, the lender is responsible for releasing the lien, which usually means they sign off on the title or send a lien release document confirming the loan is satisfied. That release is what finally clears the way for the title to transfer cleanly to a new owner, whether that's a private buyer, a dealership, or a junk car buyer. Exactly how that release gets documented and processed varies by state and sometimes by lender, so your lender's customer service line and your state's DMV are the two places that can tell you precisely what paperwork they need and how long it typically takes once a payoff is received.",
+      "## What If the Loan Is Already Paid Off?",
+      "Plenty of people assume a lien is gone the moment they make their last payment, but paying off a loan and formally releasing the lien aren't always the same event. If you've owned the car for a while and believe the loan is long settled, it's worth [confirming the lien was actually cleared in your state's records](/do-i-need-a-title-to-sell-my-junk-car/) rather than just taking your old payment history as proof. An old, unreleased lien sitting quietly on a paid-off car can hold up a sale the same way an active loan would, and it's a quick thing to check before you're standing in your driveway with a tow truck waiting.",
+      "## Getting a Quote With a Lien Still Attached",
+      "You don't need the loan resolved before you find out what your car is worth. Describing the vehicle's year, make, model, and condition, and mentioning upfront that there's still a loan or lien on it, is usually enough for a buyer to give you an honest number and tell you what they'd need to close the sale cleanly. That's true whether the car still runs or whether [it hasn't moved under its own power in a while](/how-to-sell-a-car-that-doesnt-run-step-by-step/). Being upfront about the lien from the first conversation is the single biggest thing you can do to keep the sale from hitting a snag later, since it gives the buyer time to tell you exactly what they'll need from you and from your lender before pickup day.",
+      "A loan or lien on the car you're ready to be done with isn't the dead end it can feel like. It adds a step, not a wall. If you want to see what your car is worth as-is, [getting a free quote](/get-quote/) takes a few minutes, and you can ask right away how they'd handle the payoff and lien release for your specific situation.",
+    ],
+    faqs: [
+      {
+        question: "Can I sell my car if I still owe money on it?",
+        answer:
+          "Yes. An open loan means the payoff has to be handled as part of the sale rather than beforehand, but it doesn't prevent the sale itself. Mention it upfront so the buyer knows what to expect.",
+      },
+      {
+        question: "Who releases the lien on my car?",
+        answer:
+          "Your lender does, once the loan balance is paid. They typically sign off on the title or send a lien release document confirming the loan is satisfied, which is what allows the title to transfer.",
+      },
+      {
+        question: "I paid off my loan years ago. Could there still be a lien?",
+        answer:
+          "It's possible if the lien was never formally released in your state's records, even though you finished paying. It's worth confirming with your state's DMV rather than assuming payment history alone cleared it.",
+      },
+      {
+        question: "Does having a lien lower my offer?",
+        answer:
+          "Not on its own. A lien affects how the sale gets closed out, not what the car is worth. Describe the car's condition honestly and mention the lien so the buyer can tell you how they'd handle the payoff.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): PostEntry | undefined {
