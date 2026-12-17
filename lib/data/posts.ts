@@ -651,6 +651,51 @@ export const posts: PostEntry[] = [
       },
     ],
   },
+  {
+    slug: "sell-junk-car-missing-engine-or-parts",
+    title: "Can You Sell a Junk Car With a Missing Engine or Missing Parts?",
+    excerpt:
+      "A car doesn't need to be whole to be worth something. Here's how missing an engine, transmission, or other major part actually affects a junk car sale.",
+    date: "2026-12-17",
+    category: "blog",
+    author: "cashforcar39gmail-com",
+    content: [
+      "If your car is sitting there without an engine, a transmission, a catalytic converter, or even all four wheels, it's easy to assume nobody wants it. Most people picture a junk car buyer wanting something closer to a complete vehicle, just broken down. In reality, a lot of what a junk buyer is paying for isn't the running condition at all, it's the metal, the remaining parts, and what's left to work with. Missing pieces change the math, but they don't take the car off the table.",
+      "## Why Missing Parts Doesn't Mean Worthless",
+      "A car that's missing its engine or transmission is still made of steel, aluminum, glass, wiring, and dozens of smaller components that have value on their own. Even with the biggest, heaviest parts gone, the body, the remaining drivetrain pieces, the interior, and the electronics can still add up to something worth buying. Buyers who deal in this kind of inventory aren't expecting a car that runs, they're expecting exactly what you have: a vehicle in whatever state it's actually in. An incomplete car is worth less than the same car with everything intact, but it isn't worth nothing, and that gap is usually smaller than people assume.",
+      "## Which Missing Parts Matter Most",
+      "Not every missing component affects an offer the same way. An engine or transmission is a major mechanical assembly, so its absence is usually factored in more heavily than, say, a missing radio or a cracked mirror. A missing catalytic converter gets noticed too, since it's a part with its own separate recycling value, and buyers will usually ask about it directly because its absence is common after theft. Wheels and tires, a missing battery, or stripped interior trim matter less in the bigger picture, they bring the number down a bit, but they're not going to be the reason a buyer walks away. The general pattern is that bigger assemblies affect the offer more than smaller trim pieces, but almost nothing on this list disqualifies the car entirely.",
+      "## Why Disclosing Missing Parts Upfront Actually Helps You",
+      "It might feel like mentioning what's missing will tank your offer before you even get one, but the opposite is usually true. A buyer who knows exactly what they're dealing with before they arrive can give you a number that holds up. One who shows up expecting a complete car and finds the engine gone has every reason to renegotiate on the spot, and that's the situation that actually costs you money and wastes everyone's time. Being specific, this car is missing the engine and the front bumper, or the catalytic converter was cut out last year, lets a buyer quote accurately the first time. It also tends to speed up [how a quote gets put together when the car doesn't run](/how-to-sell-a-car-that-doesnt-run-step-by-step/), since a buyer already has to work from a description instead of a test drive anyway.",
+      "## How a Buyer Actually Prices an Incomplete Car",
+      "When a buyer hears a car is missing major parts, they're mentally re-pricing it against two things: what the car would otherwise be worth in its current condition, and what it would cost or take for them to deal with the gap. A missing engine usually means the vehicle is heading toward being parted out or scrapped rather than resold as a runner, which shifts how they value it but doesn't eliminate the value. The year, make, and model still matter, a newer or more in-demand vehicle missing its engine is a different conversation than an older one with the same problem, because there's more remaining value in trim, electronics, and body panels to work with either way.",
+      "## Watch for Lowballing After the Fact",
+      "The flip side of being upfront is making sure the buyer doesn't use missing parts as an excuse to drop the price once they've already shown up. If you've described the car accurately and gotten a number based on that description, a legitimate buyer should stick close to it. A quote that changes dramatically on pickup day, for reasons that were already known beforehand, is a sign worth paying attention to. It's one of the patterns covered in [junk car buyer scams to watch out for](/junk-car-buyer-scams-to-watch-out-for/), and the best protection against it is simply being thorough and specific when you first describe the car.",
+      "A car missing its engine, a few body panels, or other major components still has a buyer out there for it, it's just a different conversation than selling a complete vehicle. The most useful thing you can do is describe exactly what's there and what isn't before you get a number, so the offer you receive is one that actually holds up. If you're ready to see what an incomplete car is worth as-is, [getting a free quote](/get-quote/) only takes a few minutes, and you can list out everything that's missing right from the start.",
+    ],
+    faqs: [
+      {
+        question: "Can I still sell my car if the engine is gone?",
+        answer:
+          "Yes. A missing engine lowers the offer compared to a complete vehicle, but the car still has value in its remaining metal, parts, and components. It's worth describing the car's condition and getting a quote rather than assuming it has no value.",
+      },
+      {
+        question: "Does a missing catalytic converter affect the offer a lot?",
+        answer:
+          "It's usually noticed and factored in, since a catalytic converter has its own separate value, but it doesn't disqualify the car. Mentioning it upfront lets the buyer give you an accurate number from the start.",
+      },
+      {
+        question: "Should I mention missing parts before getting a quote?",
+        answer:
+          "Yes. Describing exactly what's missing, whether it's the engine, transmission, wheels, or anything else, helps a buyer give you a number that holds up on pickup day instead of one that changes once they see the car in person.",
+      },
+      {
+        question: "Does a car need to be complete to be junked?",
+        answer:
+          "No. Cars missing major components, including the engine or transmission, are bought regularly. What changes is how the car is valued, not whether it can be sold at all.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): PostEntry | undefined {
